@@ -4,4 +4,4 @@ Welcome to the Discomms wiki!
 * [Database Schema](Database-Schema)  
 * [Routes](Routes)  
 * [Sample State](Sample-State)  
-* [Component Hierarchy with Wireframes](Component-Hierarchy-with-Wireframes)  
+* [Component Hierarchy](Component-Hierarchy)  
